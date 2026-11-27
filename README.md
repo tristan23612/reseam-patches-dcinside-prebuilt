@@ -9,4 +9,5 @@
 | 5.3.30 |
 
 # 소스코드
-https://github.com/tristan23612/reseam-patches/
+[https://github.com/tristan23612/reseam-patches/
+](https://github.com/tristan23612/tristan-patches)
